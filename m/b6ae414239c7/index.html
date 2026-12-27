@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#0B1220">
+<title>Por onde começar em 2027: uma mudança por semana · Ramos Tecnologia</title><meta property="og:title" content="Por onde começar em 2027: uma mudança por semana"><meta property="og:description" content="Quatro semanas de janeiro para aparecer, responder e não esquecer cliente"><meta property="og:image" content="https://pauloramosluz-dev.github.io/ramos-materiais/m/b6ae414239c7/capa-link.png"><meta property="og:type" content="article"><link rel="icon" href="../../favicon.png">
+<style>
+@font-face { font-family: Sora; font-weight: 700; font-display: swap; src: url(../../fonts/sora-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; font-display: swap; src: url(../../fonts/plus-jakarta-sans-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 600; font-display: swap; src: url(../../fonts/plus-jakarta-sans-latin-600-normal.woff2) format("woff2"); }
+:root { --navy: #0B1220; --ouro: #D4A853; --ouro-claro: #F0D08A; --ouro-texto: #8A6416; --creme: #F6F2EA; --linha: #E4DCCD;
+  --texto: #0B1220; --suave: #44506A; --azul-fundo: #E3EAFF; --azul-texto: #1D3A8A; --erro: #B42318; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--creme); color: var(--texto); font: 17px/1.65 "Plus Jakarta Sans", system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%; }
+h1, h2, h3 { font-family: Sora, system-ui, sans-serif; font-weight: 700; line-height: 1.2; letter-spacing: -.015em; margin: 0; }
+a { color: var(--ouro-texto); }
+.miolo { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+.capa { position: relative; overflow: hidden; color: #F5F1E8;
+  background: radial-gradient(520px 380px at 100% 0%, rgba(47,107,255,.36), transparent 62%), var(--navy); }
+.capa .miolo { padding-top: 22px; padding-bottom: 40px; }
+.marca { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.marca img { width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 0 0 2px var(--ouro); }
+.marca b { display: block; font-family: Sora, sans-serif; font-size: 15px; line-height: 1.2; }
+.marca span { font-size: 13px; color: #BAC0CD; }
+.selo { display: inline-block; margin-top: 36px; font-size: 12px; font-weight: 600; letter-spacing: .14em; color: var(--ouro-claro);
+  border: 1.5px solid rgba(240,208,138,.5); border-radius: 99px; padding: 4px 12px; }
+.capa h1 { margin-top: 14px; font-size: clamp(28px, 8vw, 40px); line-height: 1.12; }
+.capa .sub { margin: 14px 0 0; color: #BAC0CD; font-size: 17px; }
+.acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 20px;
+  border-radius: 12px; font: 600 16px/1.2 "Plus Jakarta Sans", sans-serif; text-decoration: none; }
+.btn-ouro { background: var(--ouro); color: var(--navy); font-family: Sora, sans-serif; font-weight: 700; }
+.btn-linha { border: 1.5px solid rgba(240,208,138,.55); color: var(--ouro-claro); }
+.btn svg { width: 18px; height: 18px; flex: none; }
+main.miolo { padding-top: 32px; padding-bottom: 24px; }
+h2 { font-size: 22px; margin-bottom: 10px; }
+.intro { margin: 0; color: var(--suave); }
+.sumario { list-style: none; margin: 20px 0 0; padding: 0; border-top: 1px solid var(--linha); }
+.sumario a { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--linha); color: var(--texto);
+  text-decoration: none; font-weight: 600; }
+.sumario span, .num { font-family: Sora, sans-serif; font-weight: 700; color: var(--ouro-texto); }
+.passo { margin-top: 28px; padding: 22px 20px; background: #FFFDF8; border: 1px solid var(--linha); border-radius: 16px;
+  scroll-margin-top: 16px; }
+.passo .num { font-size: 15px; letter-spacing: .06em; }
+.passo h3 { margin-top: 4px; font-size: 20px; }
+.porque { margin: 8px 0 0; color: var(--suave); }
+.passo ol { margin: 14px 0 0; padding-left: 22px; display: grid; gap: 8px; }
+.passo ol li::marker { color: var(--ouro-texto); font-weight: 600; }
+.dica { margin-top: 16px; padding: 12px 14px; border-radius: 12px; background: var(--azul-fundo); color: var(--azul-texto); font-size: 16px; }
+.dica b { display: block; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
+.bloco { margin-top: 40px; }
+.erros { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.erros li { position: relative; padding-left: 28px; }
+.erros li::before { content: "✕"; position: absolute; left: 0; top: 0; color: var(--erro); font-weight: 600; }
+.check { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.check label { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; background: #FFFDF8; border: 1px solid var(--linha);
+  border-radius: 12px; cursor: pointer; }
+.check input { appearance: none; -webkit-appearance: none; flex: none; width: 22px; height: 22px; margin: 2px 0 0; border: 2px solid var(--ouro-texto);
+  border-radius: 6px; display: grid; place-items: center; }
+.check input:checked { background: var(--ouro); border-color: var(--ouro); }
+.check input:checked::after { content: ""; width: 6px; height: 11px; border: solid var(--navy); border-width: 0 2.5px 2.5px 0; transform: translateY(-1px) rotate(45deg); }
+.check input:checked + span { color: var(--suave); text-decoration: line-through; }
+.check input:focus-visible { outline: 3px solid #2F6BFF; outline-offset: 2px; }
+.cta { margin-top: 44px; padding: 28px 22px; border-radius: 20px; color: #F5F1E8;
+  background: radial-gradient(420px 300px at 100% 0%, rgba(47,107,255,.34), transparent 62%), var(--navy); }
+.cta h2 { font-size: 24px; margin: 0; }
+.cta p { margin: 10px 0 0; color: #BAC0CD; }
+.cta .ou { margin-top: 14px; font-size: 15px; }
+.cta .ou a { color: var(--ouro-claro); }
+.baixar { margin-top: 20px; text-align: center; }
+.baixar a { color: var(--ouro-texto); font-weight: 600; }
+footer { max-width: 680px; margin: 0 auto; padding: 24px 20px 40px; color: #646D82; font-size: 14px; }
+footer a { color: inherit; }
+</style></head><body>
+<header class="capa"><div class="miolo">
+  <a class="marca" href="https://instagram.com/ramostecnologia.ofc"><img src="../../ramos-logo.jpg" alt=""><div><b>Ramos Tecnologia</b><span>@ramostecnologia.ofc</span></div></a>
+  <span class="selo">GUIA COMPLETO</span>
+  <h1>Por onde começar em 2027: uma mudança por semana</h1>
+  <p class="sub">Quatro semanas de janeiro para aparecer, responder e não esquecer cliente</p>
+  <div class="acoes">
+    <a class="btn btn-ouro" href="#passo-1">Começar o passo a passo</a>
+    <a class="btn btn-linha" href="guia-2027.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>Baixar em PDF</a>
+  </div>
+</div></header>
+<main class="miolo">
+  <h2>Antes de começar</h2>
+  <p class="intro">Mudar tudo de uma vez é difícil para quem trabalha sozinho. Por isso este guia divide janeiro em quatro semanas, com uma mudança em cada uma. Separe um pedaço do dia, faça só o que está na semana e marque o que terminou.</p>
+  <ol class="sumario"><li><a href="#passo-1"><span>01</span>Antes de começar: veja onde você perde cliente</a></li><li><a href="#passo-2"><span>02</span>Semana 1: apareça no Google</a></li><li><a href="#passo-3"><span>03</span>Semana 2: responda na hora</a></li><li><a href="#passo-4"><span>04</span>Semana 3: chame quem pediu orçamento</a></li><li><a href="#passo-5"><span>05</span>Semana 4: confira o que mudou</a></li></ol>
+  
+    <section class="passo" id="passo-1">
+      <div class="num">01</div>
+      <h3>Antes de começar: veja onde você perde cliente</h3>
+      <p class="porque">Cada negócio tem um problema maior. Comece sabendo qual é o seu.</p>
+      <ol><li>Abra as conversas de dezembro no WhatsApp.</li><li>Conte quantas pessoas perguntaram e não compraram.</li><li>Veja quantas esperaram muito pela sua resposta.</li><li>Veja quantas receberam o preço e nunca mais foram chamadas.</li><li>Anote os números. Você vai comparar no fim do mês.</li></ol>
+      <div class="dica"><b>Dica</b>Não precisa ser exato. Olhar as últimas 20 conversas já mostra bastante.</div>
+    </section>
+    <section class="passo" id="passo-2">
+      <div class="num">02</div>
+      <h3>Semana 1: apareça no Google</h3>
+      <p class="porque">Quem não conhece você precisa conseguir achar.</p>
+      <ol><li>Pesquise o que você faz junto com a sua cidade e veja se aparece.</li><li>Cadastre a sua empresa em google.com/business. É de graça.</li><li>Coloque endereço, telefone, horário e fotos suas.</li><li>Peça avaliação para três clientes que gostaram do seu trabalho.</li></ol>
+      <div class="dica"><b>Dica</b>Já tem cadastro? Use a semana para conferir se o horário de janeiro está certo.</div>
+    </section>
+    <section class="passo" id="passo-3">
+      <div class="num">03</div>
+      <h3>Semana 2: responda na hora</h3>
+      <p class="porque">O cliente que pergunta agora pode estar perguntando para outros também.</p>
+      <ol><li>Escreva as 5 perguntas que você mais recebe.</li><li>Escreva a resposta de cada uma, do seu jeito.</li><li>No WhatsApp Business, salve como respostas rápidas.</li><li>Ligue a mensagem de ausência para quando você não puder responder. Diga quando volta.</li></ol>
+      <div class="dica"><b>Dica</b>Exemplo de ausência: “Oi! Estou atendendo agora e volto às 14h. Me conta o que você precisa que já deixo anotado.”</div>
+    </section>
+    <section class="passo" id="passo-4">
+      <div class="num">04</div>
+      <h3>Semana 3: chame quem pediu orçamento</h3>
+      <p class="porque">São pessoas que já mostraram interesse. Vale começar por elas.</p>
+      <ol><li>Faça uma lista de quem pediu preço em dezembro e não fechou.</li><li>Mande uma mensagem simples: “Oi, [nome]! Você ainda quer fazer [serviço]?”</li><li>Anote quem respondeu.</li><li>A partir de agora, anote todo orçamento novo com o dia de chamar de novo.</li></ol>
+      <div class="dica"><b>Dica</b>Chame poucas pessoas por dia, para conseguir responder todas.</div>
+    </section>
+    <section class="passo" id="passo-5">
+      <div class="num">05</div>
+      <h3>Semana 4: confira o que mudou</h3>
+      <p class="porque">Sem conferir, você não sabe o que continuar fazendo.</p>
+      <ol><li>Olhe as conversas de janeiro do mesmo jeito que olhou as de dezembro.</li><li>Compare: quantas perguntaram, quantas esperaram e quantas voltaram.</li><li>Pergunte aos clientes novos: “Como você me achou?”</li><li>Escolha a mudança que mais ajudou e continue com ela em fevereiro.</li></ol>
+      <div class="dica"><b>Dica</b>Se uma parte toma muito do seu tempo, é a primeira que vale deixar no automático.</div>
+    </section>
+  <div class="bloco"><h2>Erros comuns</h2><ul class="erros"><li>Tentar fazer tudo no primeiro dia e largar no segundo.</li><li>Copiar resposta pronta que não parece com você.</li><li>Começar pela propaganda antes de conseguir responder quem já chama.</li></ul></div>
+  <div class="bloco"><h2>Checklist final</h2><ul class="check"><li><label><input type="checkbox"><span>Olhei as conversas de dezembro</span></label></li><li><label><input type="checkbox"><span>Minha empresa está no Google com o horário certo</span></label></li><li><label><input type="checkbox"><span>Tenho 5 respostas prontas salvas</span></label></li><li><label><input type="checkbox"><span>Chamei quem pediu orçamento em dezembro</span></label></li><li><label><input type="checkbox"><span>Comparei janeiro com dezembro</span></label></li></ul></div>
+  <div class="cta">
+    <h2>Quer começar o ano com ajuda?</h2>
+    <p>A Ramos Tecnologia faz site, robô de WhatsApp e sistema sob medida. Conte onde você perde mais cliente e a gente diz por onde começar.</p>
+    <div class="acoes"><a class="btn btn-ouro" href="https://wa.me/5571993652098?text=Oi%21%20Vi%20o%20guia%20de%202027%20e%20quero%20ajuda%20para%20come%C3%A7ar.%20Eu%20trabalho%20com%3A">Falar no WhatsApp</a></div>
+    <p class="ou">Ou chame no Direct: <a href="https://ig.me/m/ramostecnologia.ofc">@ramostecnologia.ofc</a></p>
+  </div>
+  <p class="baixar"><a href="guia-2027.pdf" download>Baixar este guia em PDF</a></p>
+</main>
+<footer>Ramos Tecnologia · Sites que viram conversa · <a href="../../politica-de-privacidade.html">Privacidade</a></footer>
+</body></html>

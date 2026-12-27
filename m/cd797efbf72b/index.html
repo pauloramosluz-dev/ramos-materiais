@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#0B1220">
+<title>O que colocar na sua página para o cliente chamar · Ramos Tecnologia</title><meta property="og:title" content="O que colocar na sua página para o cliente chamar"><meta property="og:description" content="A ordem de cima para baixo, com exemplo para 3 tipos de negócio"><meta property="og:image" content="https://pauloramosluz-dev.github.io/ramos-materiais/m/cd797efbf72b/capa-link.png"><meta property="og:type" content="article"><link rel="icon" href="../../favicon.png">
+<style>
+@font-face { font-family: Sora; font-weight: 700; font-display: swap; src: url(../../fonts/sora-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; font-display: swap; src: url(../../fonts/plus-jakarta-sans-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 600; font-display: swap; src: url(../../fonts/plus-jakarta-sans-latin-600-normal.woff2) format("woff2"); }
+:root { --navy: #0B1220; --ouro: #D4A853; --ouro-claro: #F0D08A; --ouro-texto: #8A6416; --creme: #F6F2EA; --linha: #E4DCCD;
+  --texto: #0B1220; --suave: #44506A; --azul-fundo: #E3EAFF; --azul-texto: #1D3A8A; --erro: #B42318; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--creme); color: var(--texto); font: 17px/1.65 "Plus Jakarta Sans", system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%; }
+h1, h2, h3 { font-family: Sora, system-ui, sans-serif; font-weight: 700; line-height: 1.2; letter-spacing: -.015em; margin: 0; }
+a { color: var(--ouro-texto); }
+.miolo { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+.capa { position: relative; overflow: hidden; color: #F5F1E8;
+  background: radial-gradient(520px 380px at 100% 0%, rgba(47,107,255,.36), transparent 62%), var(--navy); }
+.capa .miolo { padding-top: 22px; padding-bottom: 40px; }
+.marca { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.marca img { width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 0 0 2px var(--ouro); }
+.marca b { display: block; font-family: Sora, sans-serif; font-size: 15px; line-height: 1.2; }
+.marca span { font-size: 13px; color: #BAC0CD; }
+.selo { display: inline-block; margin-top: 36px; font-size: 12px; font-weight: 600; letter-spacing: .14em; color: var(--ouro-claro);
+  border: 1.5px solid rgba(240,208,138,.5); border-radius: 99px; padding: 4px 12px; }
+.capa h1 { margin-top: 14px; font-size: clamp(28px, 8vw, 40px); line-height: 1.12; }
+.capa .sub { margin: 14px 0 0; color: #BAC0CD; font-size: 17px; }
+.acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 20px;
+  border-radius: 12px; font: 600 16px/1.2 "Plus Jakarta Sans", sans-serif; text-decoration: none; }
+.btn-ouro { background: var(--ouro); color: var(--navy); font-family: Sora, sans-serif; font-weight: 700; }
+.btn-linha { border: 1.5px solid rgba(240,208,138,.55); color: var(--ouro-claro); }
+.btn svg { width: 18px; height: 18px; flex: none; }
+main.miolo { padding-top: 32px; padding-bottom: 24px; }
+h2 { font-size: 22px; margin-bottom: 10px; }
+.intro { margin: 0; color: var(--suave); }
+.sumario { list-style: none; margin: 20px 0 0; padding: 0; border-top: 1px solid var(--linha); }
+.sumario a { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--linha); color: var(--texto);
+  text-decoration: none; font-weight: 600; }
+.sumario span, .num { font-family: Sora, sans-serif; font-weight: 700; color: var(--ouro-texto); }
+.passo { margin-top: 28px; padding: 22px 20px; background: #FFFDF8; border: 1px solid var(--linha); border-radius: 16px;
+  scroll-margin-top: 16px; }
+.passo .num { font-size: 15px; letter-spacing: .06em; }
+.passo h3 { margin-top: 4px; font-size: 20px; }
+.porque { margin: 8px 0 0; color: var(--suave); }
+.passo ol { margin: 14px 0 0; padding-left: 22px; display: grid; gap: 8px; }
+.passo ol li::marker { color: var(--ouro-texto); font-weight: 600; }
+.dica { margin-top: 16px; padding: 12px 14px; border-radius: 12px; background: var(--azul-fundo); color: var(--azul-texto); font-size: 16px; }
+.dica b { display: block; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
+.bloco { margin-top: 40px; }
+.erros { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.erros li { position: relative; padding-left: 28px; }
+.erros li::before { content: "✕"; position: absolute; left: 0; top: 0; color: var(--erro); font-weight: 600; }
+.check { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.check label { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; background: #FFFDF8; border: 1px solid var(--linha);
+  border-radius: 12px; cursor: pointer; }
+.check input { appearance: none; -webkit-appearance: none; flex: none; width: 22px; height: 22px; margin: 2px 0 0; border: 2px solid var(--ouro-texto);
+  border-radius: 6px; display: grid; place-items: center; }
+.check input:checked { background: var(--ouro); border-color: var(--ouro); }
+.check input:checked::after { content: ""; width: 6px; height: 11px; border: solid var(--navy); border-width: 0 2.5px 2.5px 0; transform: translateY(-1px) rotate(45deg); }
+.check input:checked + span { color: var(--suave); text-decoration: line-through; }
+.check input:focus-visible { outline: 3px solid #2F6BFF; outline-offset: 2px; }
+.cta { margin-top: 44px; padding: 28px 22px; border-radius: 20px; color: #F5F1E8;
+  background: radial-gradient(420px 300px at 100% 0%, rgba(47,107,255,.34), transparent 62%), var(--navy); }
+.cta h2 { font-size: 24px; margin: 0; }
+.cta p { margin: 10px 0 0; color: #BAC0CD; }
+.cta .ou { margin-top: 14px; font-size: 15px; }
+.cta .ou a { color: var(--ouro-claro); }
+.baixar { margin-top: 20px; text-align: center; }
+.baixar a { color: var(--ouro-texto); font-weight: 600; }
+footer { max-width: 680px; margin: 0 auto; padding: 24px 20px 40px; color: #646D82; font-size: 14px; }
+footer a { color: inherit; }
+</style></head><body>
+<header class="capa"><div class="miolo">
+  <a class="marca" href="https://instagram.com/ramostecnologia.ofc"><img src="../../ramos-logo.jpg" alt=""><div><b>Ramos Tecnologia</b><span>@ramostecnologia.ofc</span></div></a>
+  <span class="selo">GUIA COMPLETO</span>
+  <h1>O que colocar na sua página para o cliente chamar</h1>
+  <p class="sub">A ordem de cima para baixo, com exemplo para 3 tipos de negócio</p>
+  <div class="acoes">
+    <a class="btn btn-ouro" href="#passo-1">Começar o passo a passo</a>
+    <a class="btn btn-linha" href="guia-pagina.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>Baixar em PDF</a>
+  </div>
+</div></header>
+<main class="miolo">
+  <h2>Antes de começar</h2>
+  <p class="intro">Uma página simples pode fazer o trabalho de um site grande, se ela responder o que o cliente quer saber. Este guia mostra o que vai em cada parte, de cima para baixo. Depois, veja três exemplos e separe o seu material. Os nomes e preços dos exemplos são inventados.</p>
+  <ol class="sumario"><li><a href="#passo-1"><span>01</span>No topo: o que você faz e onde</a></li><li><a href="#passo-2"><span>02</span>Depois: o seu trabalho em fotos</a></li><li><a href="#passo-3"><span>03</span>Em seguida: preço</a></li><li><a href="#passo-4"><span>04</span>Horário, endereço e como funciona</a></li><li><a href="#passo-5"><span>05</span>O botão que acompanha a página</a></li><li><a href="#passo-6"><span>06</span>Exemplo: costureira</a></li><li><a href="#passo-7"><span>07</span>Exemplo: eletricista</a></li><li><a href="#passo-8"><span>08</span>Exemplo: doceira</a></li></ol>
+  
+    <section class="passo" id="passo-1">
+      <div class="num">01</div>
+      <h3>No topo: o que você faz e onde</h3>
+      <p class="porque">Em poucos segundos a pessoa precisa saber se está no lugar certo.</p>
+      <ol><li>Escreva o que você faz em uma frase curta.</li><li>Diga a cidade ou os bairros onde atende.</li><li>Coloque uma foto do seu trabalho.</li><li>Coloque o botão do WhatsApp logo ali, sem precisar descer a página.</li></ol>
+      <div class="dica"><b>Dica</b>Leia a frase para alguém que não conhece o seu negócio. Se a pessoa entender de primeira, está boa.</div>
+    </section>
+    <section class="passo" id="passo-2">
+      <div class="num">02</div>
+      <h3>Depois: o seu trabalho em fotos</h3>
+      <p class="porque">O cliente quer ver antes de perguntar.</p>
+      <ol><li>Escolha de 4 a 6 fotos dos trabalhos que mais pedem.</li><li>Escreva embaixo o que é cada um.</li><li>Use fotos suas, com boa luz.</li><li>Tire as fotos repetidas ou escuras.</li></ol>
+      <div class="dica"><b>Dica</b>Antes e depois funciona bem para conserto, reforma e limpeza.</div>
+    </section>
+    <section class="passo" id="passo-3">
+      <div class="num">03</div>
+      <h3>Em seguida: preço</h3>
+      <p class="porque">Quem vê o preço já chama sabendo se cabe no bolso.</p>
+      <ol><li>Coloque o preço dos serviços mais pedidos.</li><li>Se o valor muda, escreva “a partir de”.</li><li>Diga o que está incluído.</li><li>Conte como dá para pagar.</li></ol>
+      <div class="dica"><b>Dica</b>Se não der para mostrar nenhum preço, explique de que ele depende: tamanho, quantidade ou distância.</div>
+    </section>
+    <section class="passo" id="passo-4">
+      <div class="num">04</div>
+      <h3>Horário, endereço e como funciona</h3>
+      <p class="porque">São as perguntas que você responde todo dia.</p>
+      <ol><li>Coloque os dias e horários em que atende.</li><li>Coloque o endereço ou diga que vai até o cliente.</li><li>Explique em três passos: a pessoa chama, vocês combinam e você faz.</li><li>Responda ali mesmo as dúvidas que mais aparecem.</li></ol>
+      <div class="dica"><b>Dica</b>Olhe as suas últimas conversas. As dúvidas que se repetem estão todas lá.</div>
+    </section>
+    <section class="passo" id="passo-5">
+      <div class="num">05</div>
+      <h3>O botão que acompanha a página</h3>
+      <p class="porque">O cliente decide chamar em qualquer parte, não só no fim.</p>
+      <ol><li>Deixe o botão do WhatsApp sempre aparecendo na tela.</li><li>Deixe a mensagem pronta para a pessoa só enviar.</li><li>Teste em outro celular.</li></ol>
+      <div class="dica"><b>Dica</b>Boa mensagem pronta: “Oi! Vi a sua página e quero saber sobre [serviço].”</div>
+    </section>
+    <section class="passo" id="passo-6">
+      <div class="num">06</div>
+      <h3>Exemplo: costureira</h3>
+      <p class="porque">Veja como as partes se juntam.</p>
+      <ol><li>Topo: “Consertos e roupas sob medida no Centro”.</li><li>Fotos: barra de calça, ajuste de vestido e roupa feita do zero.</li><li>Preço: “Barra a partir de R$ 20”.</li><li>Horário: “Segunda a sexta, das 9h às 18h”.</li><li>Mensagem pronta: “Oi! Quero fazer a barra de uma calça.”</li></ol>
+      <div class="dica"><b>Dica</b>Mostre o prazo. Quem conserta roupa costuma ter dia certo para usar.</div>
+    </section>
+    <section class="passo" id="passo-7">
+      <div class="num">07</div>
+      <h3>Exemplo: eletricista</h3>
+      <p class="porque">Aqui o cliente quer saber se você atende perto e quando pode ir.</p>
+      <ol><li>Topo: “Eletricista na Zona Norte. Vou até a sua casa”.</li><li>Fotos: quadro de luz organizado, chuveiro e tomada instalados.</li><li>Preço: “Visita a partir de R$ 60”.</li><li>Horário: “Todos os dias, das 8h às 20h”.</li><li>Mensagem pronta: “Oi! Preciso de um eletricista. Meu bairro é:”</li></ol>
+      <div class="dica"><b>Dica</b>Peça uma foto do problema na mensagem pronta. Você já chega sabendo o que levar.</div>
+    </section>
+    <section class="passo" id="passo-8">
+      <div class="num">08</div>
+      <h3>Exemplo: doceira</h3>
+      <p class="porque">O cliente escolhe pela foto e pela data.</p>
+      <ol><li>Topo: “Bolos e doces para festa, por encomenda”.</li><li>Fotos: três bolos e uma mesa de doces.</li><li>Preço: “Bolo a partir de R$ 90”.</li><li>Prazo: “Peça com 3 dias de antecedência”.</li><li>Mensagem pronta: “Oi! Quero um bolo para o dia:”</li></ol>
+      <div class="dica"><b>Dica</b>Diga para quantas pessoas é cada tamanho.</div>
+    </section>
+  <div class="bloco"><h2>Erros comuns</h2><ul class="erros"><li>Começar a página contando a história da empresa, antes de dizer o que você faz.</li><li>Colocar o telefone só como imagem, sem dar para tocar.</li><li>Deixar um preço antigo na página.</li></ul></div>
+  <div class="bloco"><h2>Checklist final</h2><ul class="check"><li><label><input type="checkbox"><span>Uma frase dizendo o que faço e onde</span></label></li><li><label><input type="checkbox"><span>De 4 a 6 fotos do meu trabalho</span></label></li><li><label><input type="checkbox"><span>Preço ou “a partir de” dos mais pedidos</span></label></li><li><label><input type="checkbox"><span>Dias, horários e endereço</span></label></li><li><label><input type="checkbox"><span>Botão do WhatsApp com a mensagem pronta</span></label></li></ul></div>
+  <div class="cta">
+    <h2>Quer uma página assim para o seu negócio?</h2>
+    <p>A Ramos Tecnologia faz a sua. Conte o que você faz e mande as fotos que já tem. A gente mostra como pode ficar.</p>
+    <div class="acoes"><a class="btn btn-ouro" href="https://wa.me/5571993652098?text=Oi%21%20Vi%20o%20guia%20da%20p%C3%A1gina%20e%20quero%20uma%20para%20o%20meu%20neg%C3%B3cio.%20Eu%20trabalho%20com%3A">Falar no WhatsApp</a></div>
+    <p class="ou">Ou chame no Direct: <a href="https://ig.me/m/ramostecnologia.ofc">@ramostecnologia.ofc</a></p>
+  </div>
+  <p class="baixar"><a href="guia-pagina.pdf" download>Baixar este guia em PDF</a></p>
+</main>
+<footer>Ramos Tecnologia · Sites que viram conversa · <a href="../../politica-de-privacidade.html">Privacidade</a></footer>
+</body></html>
